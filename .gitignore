@@ -1,0 +1,14 @@
+# Datos pesados y artefactos locales
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Python / Conda / Jupyter
+__pycache__/
+*.py[cod]
+*.class
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+EOR

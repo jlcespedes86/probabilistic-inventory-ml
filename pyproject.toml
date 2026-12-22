@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "probabilistic-inventory-ml"
+version = "0.1.0"
+description = "Forecasting probabilístico por cuantiles y optimización de inventario sobre M5 Walmart"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
